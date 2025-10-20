@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Create account — Wholeness Parlour</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<header class="site-header"><div class="brand"><img src="assets/images/logo.svg" class="logo"/> <span class="brand-title">Wholeness Parlour</span></div><nav class="nav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a></nav></header>
+<main class="container auth-page"><h1>Create account</h1>
+<form id="signup-form" class="auth-form">
+  <label>Full name<input type="text" id="signup-name" required></label>
+  <label>Email<input type="email" id="signup-email" required></label>
+  <label>Password<input type="password" id="signup-password" required></label>
+  <div class="form-actions"><button class="btn primary" id="signup-btn" type="button">Create account</button> <a href="login.html" class="btn">Sign in</a></div>
+  <p class="muted">You will be able to sign in as admin if you have the admin code.</p>
+</form>
+</main><footer class="site-footer"><div class="container footer-inner"><div>&copy; <span id="y5"></span> Wholeness Parlour</div></div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/auth.js"></script><script>document.getElementById('y5').textContent=new Date().getFullYear();</script>
+</body></html>

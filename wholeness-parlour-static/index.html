@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wholeness Parlour — Where Faith Meets Creativity</title>
+  <meta name="description" content="Wholeness Parlour — curated books, devotionals & faith-inspired wears" />
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://unpkg.com/three@0.152.0/build/three.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><img src="assets/images/logo.svg" alt="WP" class="logo"/> <span class="brand-title">Wholeness Parlour</span></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="login.html" class="auth-link">Sign in</a>
+    </nav>
+  </header>
+
+  <main class="container hero-page">
+    <section class="hero-left">
+      <h1>Wholeness Parlour</h1>
+      <p class="lead">Where faith meets creativity — books, devotionals, bible boxes and faith-inspired wears to nourish your soul.</p>
+      <div class="cta">
+        <a href="shop.html" class="btn primary">Shop Now</a>
+        <a href="about.html" class="btn">Learn More</a>
+      </div>
+      <div class="feature-grid">
+        <div class="feature"><strong>Fiction</strong><span>Literary beauty & stories</span></div>
+        <div class="feature"><strong>E-Pamphlets</strong><span>Short, powerful reads</span></div>
+        <div class="feature"><strong>Bible Box</strong><span>Curated devotion boxes</span></div>
+        <div class="feature"><strong>Faith Wears</strong><span>T-Shirts, hoodies & more</span></div>
+      </div>
+    </section>
+    <section class="hero-right">
+      <div id="hero-3d" class="hero-3d" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <section class="container featured">
+    <h2>Featured</h2>
+    <div id="featured-grid" class="product-grid"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> Wholeness Parlour</div>
+      <div>Contact: <a href="mailto:hello@wholenessparlour.example">hello@wholenessparlour.example</a></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

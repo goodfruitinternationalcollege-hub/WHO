@@ -1,0 +1,6 @@
+(function(){
+  function el(id){ return document.getElementById(id); }
+  function signup(){ const name=el('signup-name').value.trim(); const email=el('signup-email').value.trim(); const pwd=el('signup-password').value; if(!email||!pwd) return alert('Email & password required'); const existing = WPStatic.findUserByEmail(email); if(existing) return alert('Account exists'); const user={id:'u'+Date.now(),name, email, role:'customer', pwd}; WPStatic.addUser(user); localStorage.setItem('wp_user', JSON.stringify(user)); alert('Account created (demo). You are signed in.'); window.location.href='shop.html'; }
+  function login(){ const email=el('login-email').value.trim(); const pwd=el('login-password').value; const users = JSON.parse(localStorage.getItem('wp_static_v1')||'{}').users||[]; const u = users.find(x=>x.email===email && x.pwd===pwd); if(!u) return alert('Invalid credentials (demo)'); localStorage.setItem('wp_user', JSON.stringify(u)); alert('Signed in (demo)'); window.location.href='shop.html'; }
+  document.addEventListener('DOMContentLoaded', function(){ if(el('signup-btn')) el('signup-btn').addEventListener('click', signup); if(el('login-btn')) el('login-btn').addEventListener('click', login); });
+})();

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Shop — Wholeness Parlour</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<header class="site-header"><div class="brand"><img src="assets/images/logo.svg" class="logo"/> <span class="brand-title">Wholeness Parlour</span></div>
+<nav class="nav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="login.html">Sign in</a><a href="admin.html">Admin</a></nav></header>
+<main class="container">
+  <div class="shop-top"><h1>Shop</h1><div class="shop-tabs"><button data-tab="all" class="tab active">All</button><button data-tab="fiction" class="tab">FictionZone</button><button data-tab="epamphlet" class="tab">E-Pamphlet</button><button data-tab="biblebox" class="tab">Bible Box</button><button data-tab="faithwear" class="tab">Faith Wears</button></div></div>
+  <div id="shop-grid" class="product-grid"></div>
+  <div class="cart-mini"><a href="javascript:void(0)" id="open-cart">Open Cart (<span id="cart-count">0</span>)</a></div>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><div>&copy; <span id="year2"></span> Wholeness Parlour</div><div>Contact: hello@wholenessparlour.example</div></div></footer>
+
+<!-- Cart modal -->
+<div id="cart-modal" class="modal" hidden></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ui.js"></script>
+<script>document.getElementById('year2').textContent=new Date().getFullYear();</script>
+</body></html>
